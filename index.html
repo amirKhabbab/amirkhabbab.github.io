@@ -3,480 +3,349 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Amir Khabbab Ahammed — Lecturer &amp; AI Researcher</title>
-  <meta name="description" content="Amir Khabbab Ahammed, Lecturer in CSE at World University of Bangladesh. Research in deep learning for healthcare and agriculture: chest X-ray classification, knowledge distillation, explainable AI, crop disease detection.">
-  <meta property="og:title" content="Amir Khabbab Ahammed — Lecturer & AI Researcher">
-  <meta property="og:description" content="Deep learning for healthcare and agriculture. Lecturer in CSE, Dhaka.">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231F5C4A'/><rect x='6' y='6' width='9' height='9' fill='%23EEF1EC'/><rect x='17' y='6' width='9' height='9' fill='%2390B5A6'/><rect x='6' y='17' width='9' height='9' fill='%2390B5A6'/><rect x='17' y='17' width='9' height='9' fill='%23C9A227'/></svg>">
+  <title>Amir Khabbab Ahammed | Lecturer in CSE, AI Researcher</title>
+  <meta name="description" content="Amir Khabbab Ahammed, Lecturer in Computer Science and Engineering at World University of Bangladesh. Research in medical image analysis, knowledge distillation, explainable AI and computer vision for agriculture. Seeking PhD and Master's positions abroad.">
+  <meta name="author" content="Amir Khabbab Ahammed">
+  <meta property="og:title" content="Amir Khabbab Ahammed | Lecturer in CSE, AI Researcher">
+  <meta property="og:description" content="Deep learning for healthcare and agriculture. Seeking PhD and Master's positions abroad.">
+  <meta property="og:type" content="profile">
+  <meta property="og:image" content="https://amirkhabbab.github.io/photo.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230F4C81'/><text x='16' y='22' font-family='Georgia,serif' font-size='16' fill='white' text-anchor='middle'>AK</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
 
   <style>
     :root {
-      --paper: #EEF1EC;      /* pale sage, like lab notebook paper */
-      --surface: #F7F9F5;
-      --ink: #1C2B2A;        /* deep green-black for text */
-      --ink-soft: #4A5B58;
-      --forest: #1F5C4A;     /* primary */
-      --rule: #C9D3CD;
-      --grain: #C9A227;      /* ripe-rice mustard, used sparingly */
-      --serif: "Literata", Georgia, serif;
-      --sans: "Public Sans", system-ui, sans-serif;
-      --measure: 66ch;
+      --bg: #FFFFFF;
+      --panel: #F4F6F9;
+      --text: #1F2328;
+      --muted: #59636E;
+      --rule: #E3E7EC;
+      --accent: #0F4C81;
+      --accent-soft: #E7EFF7;
+      --serif: "Source Serif 4", Georgia, serif;
+      --sans: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
     }
-
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+    html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
     body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: var(--sans);
-      font-size: 1.0625rem;
-      line-height: 1.6;
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: var(--sans); font-size: 1.075rem; line-height: 1.65;
       -webkit-font-smoothing: antialiased;
     }
-    a { color: var(--forest); text-underline-offset: 3px; text-decoration-thickness: 1px; }
-    a:hover { text-decoration-thickness: 2px; }
-    :focus-visible { outline: 2px solid var(--grain); outline-offset: 3px; border-radius: 2px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+    .container { max-width: 940px; margin: 0 auto; padding: 0 1.5rem; }
 
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; }
-
-    /* ---------- Header ---------- */
-    .site-header {
-      position: sticky; top: 0; z-index: 10;
-      background: color-mix(in srgb, var(--paper) 92%, transparent);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--rule);
+    /* Navigation */
+    header {
+      position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,0.96);
+      border-bottom: 1px solid var(--rule); backdrop-filter: blur(6px);
     }
-    .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 4rem; gap: 1rem; }
-    .brand { font-family: var(--serif); font-weight: 600; font-size: 1.05rem; color: var(--ink); text-decoration: none; }
-    .nav { display: flex; gap: 1.5rem; font-size: 0.95rem; }
-    .nav a { color: var(--ink-soft); text-decoration: none; }
-    .nav a:hover { color: var(--forest); }
-    @media (max-width: 720px) { .nav { display: none; } }
+    header .container { display: flex; align-items: center; justify-content: space-between; height: 3.6rem; gap: 1rem; }
+    .site-name { font-family: var(--serif); font-weight: 600; font-size: 1.05rem; color: var(--text); }
+    .site-name:hover { text-decoration: none; }
+    nav { display: flex; gap: 1.4rem; font-size: 0.98rem; }
+    nav a { color: var(--muted); }
+    nav a:hover { color: var(--accent); text-decoration: none; }
+    @media (max-width: 760px) { nav { display: none; } }
 
-    /* ---------- Hero ---------- */
-    .hero { padding: 5.5rem 0 4.5rem; }
-    .hero .wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: 4rem; align-items: center; }
-    .hero h1 {
-      font-family: var(--serif);
-      font-weight: 500;
-      font-size: clamp(2.6rem, 6vw, 4.4rem);
-      line-height: 1.04;
-      letter-spacing: -0.02em;
-      margin: 0 0 1.25rem;
+    /* Profile */
+    .profile { display: grid; grid-template-columns: 210px 1fr; gap: 2.5rem; padding: 3.25rem 0 2.5rem; align-items: start; }
+    .photo { width: 210px; height: auto; aspect-ratio: 450 / 570; object-fit: cover; border-radius: 6px; display: block; border: 1px solid var(--rule); }
+    h1 { font-family: var(--serif); font-weight: 600; font-size: 2.3rem; line-height: 1.15; margin: 0 0 0.35rem; letter-spacing: -0.01em; }
+    .position { margin: 0; color: var(--muted); font-size: 1.08rem; line-height: 1.5; }
+    .links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.4rem; margin: 1rem 0 1.4rem; font-size: 1rem; }
+    .links a { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 600; }
+    .links svg { width: 1.05em; height: 1.05em; fill: currentColor; }
+    .bio p { margin: 0 0 0.9rem; max-width: 68ch; }
+
+    .seeking {
+      margin-top: 1.4rem; padding: 1rem 1.2rem; background: var(--accent-soft);
+      border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; max-width: 68ch;
     }
-    .role { font-size: 1.1rem; color: var(--ink-soft); margin: 0 0 1.5rem; }
-    .lede { font-family: var(--serif); font-size: 1.3rem; line-height: 1.55; max-width: 34ch; margin: 0 0 2rem; }
-    .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
-    .btn {
-      display: inline-block; padding: 0.7rem 1.2rem; border-radius: 6px;
-      font-weight: 500; font-size: 0.98rem; text-decoration: none;
-      border: 1px solid var(--forest);
+    .seeking strong { display: block; font-family: var(--serif); font-size: 1.1rem; font-weight: 600; color: var(--accent); margin-bottom: 0.2rem; }
+    .seeking p { margin: 0; }
+
+    /* Sections */
+    section.sec { padding: 2.4rem 0; border-top: 1px solid var(--rule); }
+    h2 { font-family: var(--serif); font-weight: 600; font-size: 1.55rem; margin: 0 0 1.25rem; letter-spacing: -0.005em; }
+    h3 { font-family: var(--serif); font-weight: 600; font-size: 1.12rem; margin: 0; line-height: 1.4; }
+    .muted { color: var(--muted); }
+
+    .interests { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.55rem 2rem; }
+    .interests li { padding-left: 1rem; position: relative; }
+    .interests li::before { content: ""; position: absolute; left: 0; top: 0.68em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+    @media (max-width: 640px) { .interests { grid-template-columns: 1fr; } }
+
+    .projects { display: grid; gap: 1.4rem; }
+    .project p { margin: 0.25rem 0 0; color: var(--muted); max-width: 72ch; }
+    .status { font-family: var(--sans); font-size: 0.82rem; font-weight: 600; color: var(--accent); background: var(--accent-soft); padding: 0.1rem 0.5rem; border-radius: 4px; margin-left: 0.4rem; vertical-align: 2px; white-space: nowrap; }
+
+    /* Publications */
+    .pubs { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.3rem; }
+    .pub { display: grid; grid-template-columns: 96px 1fr; gap: 1.1rem; }
+    .venue-tag {
+      align-self: start; text-align: center; font-size: 0.8rem; font-weight: 600; color: #fff;
+      background: var(--accent); border-radius: 4px; padding: 0.2rem 0.3rem; margin-top: 0.2rem;
     }
-    .btn-primary { background: var(--forest); color: var(--paper); }
-    .btn-primary:hover { background: #174837; }
-    .btn-ghost { color: var(--forest); background: transparent; }
-    .btn-ghost:hover { background: var(--surface); }
+    .pub-title { font-weight: 600; }
+    .pub-authors, .pub-venue { display: block; color: var(--muted); }
+    .pub-authors b { color: var(--text); font-weight: 600; }
+    .pub-venue { font-style: italic; }
+    @media (max-width: 560px) { .pub { grid-template-columns: 1fr; gap: 0.3rem; } .venue-tag { justify-self: start; } }
 
-    /* ---------- Research matrix (the signature element) ---------- */
-    .matrix-card {
-      background: var(--surface);
-      border: 1px solid var(--rule);
-      border-radius: 10px;
-      padding: 1.5rem 1.5rem 1.25rem;
+    /* Teaching */
+    .courses { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0 0 1.4rem; padding: 0; list-style: none; }
+    .courses li { background: var(--panel); border: 1px solid var(--rule); border-radius: 6px; padding: 0.4rem 0.85rem; font-weight: 600; font-size: 0.98rem; }
+    .teach-notes { margin: 0; padding-left: 1.2rem; max-width: 72ch; }
+    .teach-notes li { margin-bottom: 0.45rem; }
+
+    /* CV-style entries */
+    .entries { display: grid; gap: 1.15rem; }
+    .entry { display: grid; grid-template-columns: 1fr auto; gap: 0 1.5rem; }
+    .entry .when { color: var(--muted); font-size: 0.98rem; white-space: nowrap; text-align: right; }
+    .entry .where { color: var(--muted); grid-column: 1 / -1; }
+    .entry .detail { grid-column: 1 / -1; margin: 0.15rem 0 0; color: var(--muted); max-width: 72ch; }
+    @media (max-width: 560px) { .entry { grid-template-columns: 1fr; } .entry .when { text-align: left; } }
+
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+    @media (max-width: 760px) { .two-col { grid-template-columns: 1fr; gap: 0; } .two-col > div + div { margin-top: 2.4rem; } }
+    .plain { margin: 0; padding-left: 1.2rem; }
+    .plain li { margin-bottom: 0.45rem; }
+    .skills { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 0.45rem 1.2rem; }
+    .skills dt { font-weight: 600; }
+    .skills dd { margin: 0; color: var(--muted); }
+    @media (max-width: 560px) { .skills { grid-template-columns: 1fr; } .skills dd { margin-bottom: 0.4rem; } }
+
+    footer { border-top: 1px solid var(--rule); padding: 2rem 0 2.5rem; color: var(--muted); font-size: 0.95rem; }
+    footer .container { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; }
+
+    @media (max-width: 760px) {
+      .profile { grid-template-columns: 1fr; gap: 1.5rem; padding-top: 2rem; }
+      .photo { width: 160px; }
+      h1 { font-size: 1.9rem; }
     }
-    .matrix-card h2 { font-family: var(--serif); font-weight: 500; font-size: 1.1rem; margin: 0 0 0.25rem; }
-    .matrix-card .note { font-size: 0.88rem; color: var(--ink-soft); margin: 0 0 1rem; }
-    table.matrix { border-collapse: separate; border-spacing: 5px; }
-    .matrix th { font-weight: 500; font-size: 0.85rem; color: var(--ink-soft); }
-    .matrix thead th {
-      writing-mode: vertical-rl; transform: rotate(180deg);
-      text-align: left; vertical-align: bottom; height: 8.5rem; padding: 0 0 0.25rem;
-      white-space: nowrap;
-    }
-    .matrix tbody th { text-align: right; padding-right: 0.5rem; white-space: nowrap; font-size: 0.92rem; color: var(--ink); }
-    .matrix tbody td {
-      width: clamp(1.75rem, 7vw, 2.75rem); height: clamp(1.75rem, 7vw, 2.75rem);
-      border-radius: 4px; position: relative;
-      background: var(--paper);
-      transition: transform 0.15s ease;
-    }
-    .matrix tbody td[data-v="1"] { background: #C3D7CD; }
-    .matrix tbody td[data-v="2"] { background: #6E9F8B; }
-    .matrix tbody td[data-v="3"] { background: var(--forest); }
-    .matrix tbody td.now { box-shadow: inset 0 0 0 3px var(--grain); }
-    .matrix tbody td:hover { transform: scale(1.08); }
-    .matrix td span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-    .legend { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 0.9rem; font-size: 0.82rem; color: var(--ink-soft); }
-    .legend i { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 2px; vertical-align: -1px; margin-right: 0.35rem; }
-
-    /* one orchestrated load moment: cells fill in, row by row */
-    @media (prefers-reduced-motion: no-preference) {
-      .matrix tbody td { animation: fill 0.5s ease both; }
-      .matrix tbody tr:nth-child(1) td { animation-delay: calc(var(--i) * 70ms + 150ms); }
-      .matrix tbody tr:nth-child(2) td { animation-delay: calc(var(--i) * 70ms + 450ms); }
-      @keyframes fill { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: scale(1); } }
-    }
-
-    /* ---------- Sections ---------- */
-    section.block { padding: 4.5rem 0; border-top: 1px solid var(--rule); }
-    .block .wrap { display: grid; grid-template-columns: 220px 1fr; gap: 3rem; }
-    .block h2 {
-      font-family: var(--serif); font-weight: 500; font-size: 1.75rem;
-      line-height: 1.2; margin: 0; letter-spacing: -0.01em;
-    }
-    .block p { max-width: var(--measure); margin: 0 0 1rem; }
-    .block .body > :last-child { margin-bottom: 0; }
-
-    .about-grid { display: grid; grid-template-columns: 1fr 180px; gap: 2.5rem; align-items: start; }
-    .portrait {
-      width: 180px; aspect-ratio: 4 / 5; border-radius: 8px; overflow: hidden;
-      background: var(--forest); color: var(--paper);
-      display: grid; place-items: center;
-      font-family: var(--serif); font-size: 3rem; font-weight: 500;
-    }
-    .portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .portrait img ~ span { display: none; }
-
-    /* research projects */
-    .projects { list-style: none; margin: 0; padding: 0; display: grid; gap: 2.25rem; }
-    .projects li { max-width: var(--measure); }
-    .projects h3 { font-family: var(--serif); font-weight: 600; font-size: 1.2rem; line-height: 1.35; margin: 0 0 0.4rem; }
-    .status {
-      display: inline-block; font-size: 0.8rem; font-weight: 500;
-      padding: 0.15rem 0.55rem; border-radius: 999px; margin-bottom: 0.6rem;
-      background: #DCE7E0; color: var(--forest);
-    }
-    .status.active { background: #F3E6B8; color: #6B5410; }
-    .projects p { margin: 0; color: var(--ink-soft); }
-    .tags { margin: 0.6rem 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; }
-    .tags li { font-size: 0.82rem; border: 1px solid var(--rule); border-radius: 4px; padding: 0.1rem 0.5rem; color: var(--ink-soft); }
-
-    /* publications */
-    .pubs { margin: 0; padding: 0 0 0 1.4rem; display: grid; gap: 1.5rem; max-width: var(--measure); }
-    .pubs li::marker { color: var(--ink-soft); font-size: 0.9rem; }
-    .pubs span { display: block; }
-    .pub-title { font-family: var(--serif); font-weight: 600; font-size: 1.08rem; line-height: 1.4; }
-    .pub-authors { color: var(--ink-soft); margin-top: 0.2rem; }
-    .pub-authors b { color: var(--ink); font-weight: 600; }
-    .pub-venue { font-style: italic; color: var(--ink-soft); font-size: 0.95rem; }
-    .honours { margin: 0; padding-left: 1.2rem; max-width: var(--measure); color: var(--ink-soft); }
-    .honours li { margin-bottom: 0.4rem; }
-
-    /* teaching */
-    .teach { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 2rem; }
-    .teach h3 { font-family: var(--serif); font-weight: 600; font-size: 1.1rem; margin: 0 0 0.4rem; }
-    .teach p { color: var(--ink-soft); margin: 0; }
-
-    /* experience timeline: a real sequence, so a line + dots */
-    .timeline { list-style: none; margin: 0; padding: 0 0 0 1.5rem; border-left: 2px solid var(--rule); }
-    .timeline li { position: relative; padding: 0 0 2rem; }
-    .timeline li:last-child { padding-bottom: 0; }
-    .timeline li::before {
-      content: ""; position: absolute; left: calc(-1.5rem - 6px); top: 0.45rem;
-      width: 10px; height: 10px; border-radius: 50%; background: var(--paper); border: 2px solid var(--forest);
-    }
-    .timeline li.current::before { background: var(--forest); }
-    .when { font-size: 0.9rem; color: var(--ink-soft); }
-    .timeline h3 { font-family: var(--serif); font-weight: 600; font-size: 1.1rem; margin: 0.1rem 0 0.1rem; }
-    .timeline p { margin: 0; color: var(--ink-soft); }
-
-    .edu { margin-top: 3rem; }
-    .edu h3.sub { font-family: var(--serif); font-weight: 500; font-size: 1.25rem; margin: 0 0 1rem; }
-    .edu dl { margin: 0; display: grid; gap: 1rem; }
-    .edu dt { font-weight: 600; }
-    .edu dd { margin: 0.1rem 0 0; color: var(--ink-soft); max-width: var(--measure); }
-
-    /* contact */
-    .contact-list { list-style: none; padding: 0; margin: 1.25rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.75rem 2rem; }
-    .contact-list span { display: block; font-size: 0.85rem; color: var(--ink-soft); }
-    .contact-list a { font-weight: 500; word-break: break-word; }
-
-    footer { border-top: 1px solid var(--rule); padding: 2rem 0 3rem; font-size: 0.88rem; color: var(--ink-soft); }
-
-    /* ---------- Responsive ---------- */
-    @media (max-width: 900px) {
-      .hero { padding: 3.5rem 0 3rem; }
-      .hero .wrap { grid-template-columns: 1fr; gap: 2.5rem; }
-      .block .wrap { grid-template-columns: 1fr; gap: 1.5rem; }
-    }
-    @media (max-width: 560px) {
-      .about-grid { grid-template-columns: 1fr; }
-      .portrait { width: 140px; order: -1; }
-      .matrix thead th { height: 7.5rem; font-size: 0.78rem; }
-      .matrix tbody th { font-size: 0.82rem; }
-      .matrix-card { padding: 1.1rem; }
+    @media print {
+      header, .links svg { display: none; }
+      section.sec { break-inside: avoid; }
     }
   </style>
 </head>
 <body>
 
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="#top">A. K. Ahammed</a>
-      <nav class="nav" aria-label="Sections">
-        <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="#publications">Publications</a>
-        <a href="#teaching">Teaching</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
-      </nav>
+<header>
+  <div class="container">
+    <a class="site-name" href="#top">Amir Khabbab Ahammed</a>
+    <nav aria-label="Sections">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="cv.pdf">CV</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container" id="top">
+
+  <!-- ===== Profile ===== -->
+  <section class="profile">
+    <!-- EDIT: replace photo.jpg to change your picture -->
+    <img class="photo" src="photo.jpg" alt="Amir Khabbab Ahammed" width="450" height="570">
+    <div>
+      <h1>Amir Khabbab Ahammed</h1>
+      <p class="position">Lecturer, Department of Computer Science and Engineering<br>World University of Bangladesh, Dhaka</p>
+
+      <div class="links">
+        <a href="mailto:amirkhabbab99@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4 7.3V17h16V7.3l-8 4.9zM5.1 7 12 11.2 18.9 7H5.1z"/></svg>Email</a>
+        <a href="cv.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l6 6v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1zm7 1.5V9h5.5L13 3.5zM8 13h8v1.6H8V13zm0 3.4h8V18H8v-1.6z"/></svg>CV (PDF)</a>
+        <a href="https://github.com/amirKhabbab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>GitHub</a>
+        <!-- EDIT: add Google Scholar / ORCID / LinkedIn links here in the same format, e.g.
+        <a href="https://scholar.google.com/citations?user=XXXX">Google Scholar</a> -->
+      </div>
+
+      <div class="bio">
+        <p>I am a Lecturer in Computer Science and Engineering at World University of Bangladesh, a Research Assistant at the Institute of Advanced Research and Technology, and a Research Supervisor at ResearchBuddy AI. I received my M.Sc. (CGPA 3.97/4.00) and B.Sc. (Cum Laude) in Computer Science and Engineering from East West University, Dhaka.</p>
+        <p>My research focuses on deep learning for healthcare and agriculture. I work on medical image classification with knowledge distillation and explainable AI, generative models for imbalanced clinical data, and the generalization of crop disease detection models across datasets. I am particularly interested in AI systems that are efficient, interpretable and reliable outside the data they were trained on.</p>
+      </div>
+
+      <div class="seeking">
+        <strong>Seeking PhD and Master's positions</strong>
+        <p>I am looking for funded PhD and Master's opportunities abroad in machine learning, computer vision and medical AI. I would be glad to hear from faculty with openings in related areas. <a href="mailto:amirkhabbab99@gmail.com">Get in touch</a>.</p>
+      </div>
     </div>
-  </header>
+  </section>
 
-  <main id="top">
+  <!-- ===== Research ===== -->
+  <section class="sec" id="research">
+    <h2>Research interests</h2>
+    <ul class="interests">
+      <li>Medical image analysis</li>
+      <li>Explainable AI (XAI)</li>
+      <li>Knowledge distillation and efficient models</li>
+      <li>Generative AI for class imbalance</li>
+      <li>Computer vision for agriculture</li>
+      <li>Natural language processing</li>
+    </ul>
 
-    <!-- ================= HERO ================= -->
-    <section class="hero">
-      <div class="wrap">
+    <h2 style="margin-top:2.2rem">Ongoing research</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Interpretable and efficient chest disease classification <span class="status">Journal manuscript in preparation</span></h3>
+        <p>Extends my M.Sc. thesis: knowledge distillation compresses a large teacher network into a lightweight student model for chest X-ray classification, and XAI methods show which image regions drive each prediction.</p>
+      </div>
+      <div class="project">
+        <h3>Cross-dataset generalization of crop disease classifiers <span class="status">In progress</span></h3>
+        <p>Trains on a single plant disease dataset and evaluates on several independent datasets of the same crop, addressing small test sets, data leakage, label mismatch and untested generalization claims.</p>
+      </div>
+      <div class="project">
+        <h3>GENESIS Lab: Generative AI for Synthetic Data and Imbalance in Healthcare <span class="status">Lab lead</span></h3>
+        <p>A research lab I lead at ResearchBuddy AI, guiding student researchers through a six-month program from problem definition to manuscript submission on synthetic data generation for under-represented clinical classes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Publications ===== -->
+  <!-- EDIT: add new papers at the top. Copy one <li class="pub"> block. -->
+  <section class="sec" id="publications">
+    <h2>Publications</h2>
+    <ol class="pubs">
+      <li class="pub">
+        <span class="venue-tag">ICCA 2026</span>
         <div>
-          <h1>Amir Khabbab Ahammed</h1>
-          <p class="role">Lecturer, Computer Science and Engineering, World University of Bangladesh</p>
-          <p class="lede">I teach algorithms and research deep learning for healthcare and agriculture: reading chest X-rays, spotting crop disease, and making models smaller, explainable and fair to rare classes.</p>
-          <div class="actions">
-            <a class="btn btn-primary" href="#research">See my research</a>
-            <!-- EDIT: to update your CV, upload a new file named cv.pdf -->
-            <a class="btn btn-ghost" href="cv.pdf">Download CV</a>
-          </div>
+          <span class="pub-title">Calibrated Near-OOD Selective Prediction for Diabetes Risk Stratification: A Hybrid Uncertainty Scoring Framework</span>
+          <span class="pub-authors">M. T. Hossain, R. H. Rejon, <b>A. K. Ahammed</b>, T. Rahman, T. Hasan, N. Mumenin</span>
+          <span class="pub-venue">4th International Conference on Computing Advancements (ICCA), 2026</span>
         </div>
+      </li>
+      <li class="pub">
+        <span class="venue-tag">ICO 2023</span>
+        <div>
+          <span class="pub-title">Deep Learning-Based Identification of Lung and Colon Cancer</span>
+          <span class="pub-authors">S. T. Rahman, F. Akter, <b>A. K. Ahammed</b>, S. K. Das, A. W. Reza</span>
+          <span class="pub-venue">7th International Conference on Intelligent Computing and Optimization, Springer, 2023</span>
+        </div>
+      </li>
+      <li class="pub">
+        <span class="venue-tag">CIIR 2023</span>
+        <div>
+          <span class="pub-title">Advancing Cucumber Disease Detection in Agriculture through Machine Vision and Drone Technology</span>
+          <span class="pub-authors">S. T. Rahman, N. Vaskar, <b>A. K. Ahammed</b>, M. Hasan</span>
+          <span class="pub-venue">2nd International Conference on Cyber Intelligence and Information Retrieval (CIIR), 2023</span>
+        </div>
+      </li>
+      <li class="pub">
+        <span class="venue-tag">ICO 2023</span>
+        <div>
+          <span class="pub-title">Impact Analysis of Rooftop Solar Photovoltaic Systems in Academic Buildings</span>
+          <span class="pub-authors">P. N. Nayan, <b>A. K. Ahammed</b>, A. Rahman, F. T. Johora, A. W. Reza, M. Arefin</span>
+          <span class="pub-venue">6th International Conference on Intelligent Computing and Optimization, Springer, 2023</span>
+        </div>
+      </li>
+    </ol>
+  </section>
 
-        <!-- Research matrix. Edit data-v (0 = none, 1 = some, 2 = strong, 3 = core focus).
-             Add class="now" to a cell to mark it as active work. -->
-        <div class="matrix-card">
-          <h2>Where my research sits</h2>
-          <p class="note">Problems I work on, by domain and method</p>
-          <table class="matrix">
-            <thead>
-              <tr>
-                <td></td>
-                <th scope="col">Classification</th>
-                <th scope="col">Object detection</th>
-                <th scope="col">Knowledge distillation</th>
-                <th scope="col">Explainable AI</th>
-                <th scope="col">Synthetic data</th>
-                <th scope="col">Cross-dataset tests</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Healthcare</th>
-                <td style="--i:0" data-v="3" title="Healthcare + classification: chest X-ray disease classification"><span>Core focus</span></td>
-                <td style="--i:1" data-v="2" title="Healthcare + object detection"><span>Strong</span></td>
-                <td style="--i:2" data-v="3" title="Healthcare + knowledge distillation: compact chest X-ray models (M.Sc. thesis)"><span>Core focus</span></td>
-                <td style="--i:3" data-v="3" title="Healthcare + explainable AI: showing what the model looks at"><span>Core focus</span></td>
-                <td style="--i:4" data-v="3" class="now" title="Healthcare + synthetic data: GENESIS Lab, generative AI for class imbalance"><span>Core focus, active</span></td>
-                <td style="--i:5" data-v="1" title="Healthcare + cross-dataset testing"><span>Some</span></td>
-              </tr>
-              <tr>
-                <th scope="row">Agriculture</th>
-                <td style="--i:0" data-v="3" title="Agriculture + classification: crop disease classification"><span>Core focus</span></td>
-                <td style="--i:1" data-v="2" title="Agriculture + object detection"><span>Strong</span></td>
-                <td style="--i:2" data-v="0" title="Agriculture + knowledge distillation"><span>None yet</span></td>
-                <td style="--i:3" data-v="1" title="Agriculture + explainable AI"><span>Some</span></td>
-                <td style="--i:4" data-v="0" title="Agriculture + synthetic data"><span>None yet</span></td>
-                <td style="--i:5" data-v="3" class="now" title="Agriculture + cross-dataset tests: train on one dataset, test on many"><span>Core focus, active</span></td>
-              </tr>
-            </tbody>
-          </table>
-          <div class="legend" aria-hidden="true">
-            <span><i style="background:#C3D7CD"></i>Some</span>
-            <span><i style="background:#6E9F8B"></i>Strong</span>
-            <span><i style="background:#1F5C4A"></i>Core focus</span>
-            <span><i style="background:transparent; box-shadow: inset 0 0 0 2px #C9A227"></i>Working on it now</span>
-          </div>
-        </div>
+  <!-- ===== Teaching ===== -->
+  <section class="sec" id="teaching">
+    <h2>Teaching</h2>
+    <p class="muted" style="margin:0 0 0.8rem">Undergraduate courses I have taught</p>
+    <ul class="courses">
+      <li>Introduction to Programming</li>
+      <li>Fundamentals of Computing</li>
+      <li>Object Oriented Programming</li>
+      <li>Data Structures</li>
+      <li>Algorithms</li>
+    </ul>
+    <ul class="teach-notes">
+      <li>Design course assessments, including quizzes, assignments and final examination question sets.</li>
+      <li>Supervise undergraduate thesis and final-year project groups, from proposal review to paper submission.</li>
+      <li>Supervise student researchers at ResearchBuddy AI through a structured 24-session research program.</li>
+      <li>Served three years as a teaching assistant at East West University (2022 to 2025).</li>
+    </ul>
+  </section>
+
+  <!-- ===== Experience ===== -->
+  <section class="sec" id="experience">
+    <h2>Experience</h2>
+    <div class="entries">
+      <div class="entry">
+        <h3>Research Assistant</h3><span class="when">Oct 2025 to present</span>
+        <span class="where">Institute of Advanced Research and Technology</span>
       </div>
-    </section>
-
-    <!-- ================= ABOUT ================= -->
-    <section class="block" id="about">
-      <div class="wrap">
-        <h2>About</h2>
-        <div class="about-grid">
-          <div class="body">
-            <p>I'm a Lecturer in the Department of Computer Science and Engineering at World University of Bangladesh and a Research Assistant at the Institute of Advanced Research and Technology. I hold an M.Sc. (CGPA 3.97/4.00) and a B.Sc. in Computer Science and Engineering from East West University, where I also spent three years as a teaching assistant.</p>
-            <p>My research applies machine learning and deep learning to problems where mistakes are costly: medical diagnosis from images and tabular data, and plant disease in crops, with growing work in natural language processing. I care about whether a model holds up outside the dataset it was trained on, whether a doctor or farmer can see why it made a decision, and whether it still works when the rare cases are the ones that matter most.</p>
-            <p>I'm open to research collaborations and to supervising students who want to publish their first paper.</p>
-          </div>
-          <!-- EDIT: save a photo of yourself as photo.jpg in this folder. Until then your initials show. -->
-          <div class="portrait">
-            <img src="photo.jpg" alt="Portrait of Amir Khabbab Ahammed" onerror="this.remove()">
-            <span aria-hidden="true">AKA</span>
-          </div>
-        </div>
+      <div class="entry">
+        <h3>Lecturer</h3><span class="when">Jul 2025 to present</span>
+        <span class="where">Department of CSE, World University of Bangladesh</span>
       </div>
-    </section>
-
-    <!-- ================= RESEARCH ================= -->
-    <section class="block" id="research">
-      <div class="wrap">
-        <h2>Research</h2>
-        <div class="body">
-          <ul class="projects">
-            <li>
-              <span class="status active">Manuscript in preparation</span>
-              <h3>Chest disease classification with knowledge distillation and explainable AI</h3>
-              <p>My M.Sc. thesis: a large teacher network passes what it learns to a much smaller student model that classifies chest X-rays, so it can run on modest hardware. Explainability methods then show which regions of the image drove each prediction. I'm now turning this into a journal paper with fully reproducible results.</p>
-              <ul class="tags"><li>Chest X-ray</li><li>Knowledge distillation</li><li>XAI</li><li>CNNs</li></ul>
-            </li>
-            <li>
-              <span class="status active">In progress</span>
-              <h3>Do crop disease models generalize? Training on one dataset, testing on many</h3>
-              <p>Many plant disease models report near-perfect accuracy, then fail on photos from a different farm. This study trains on a single dataset and evaluates on several others of the same crop, looking at tiny test sets, data leakage, label mismatches and claims of generalization that were never tested.</p>
-              <ul class="tags"><li>Agriculture</li><li>Computer vision</li><li>Domain shift</li><li>Benchmarking</li></ul>
-            </li>
-            <li>
-              <span class="status">Lab</span>
-              <h3>GENESIS Lab: Generative AI for Synthetic Data and Imbalance in Healthcare</h3>
-              <p>A research lab I founded and supervise on the Research Buddy platform. Over a six-month, 24-session program, beginner researchers go from defining a problem to submitting a manuscript, using generative models to create synthetic medical data for the rare classes real datasets lack.</p>
-              <ul class="tags"><li>Generative AI</li><li>Class imbalance</li><li>Healthcare data</li><li>Mentoring</li></ul>
-            </li>
-          </ul>
-
-        </div>
+      <div class="entry">
+        <!-- EDIT: add your start date, e.g. "Mar 2026 to present" -->
+        <h3>Research Supervisor</h3><span class="when">Present</span>
+        <span class="where">ResearchBuddy AI</span>
+        <p class="detail">Lead GENESIS Lab and mentor student researchers from problem definition to publication.</p>
       </div>
-    </section>
-
-    <!-- ================= PUBLICATIONS ================= -->
-    <!-- EDIT: add new papers at the top of the list. -->
-    <section class="block" id="publications">
-      <div class="wrap">
-        <h2>Publications</h2>
-        <div class="body">
-          <ol class="pubs" reversed>
-            <li>
-              <span class="pub-title">Calibrated Near-OOD Selective Prediction for Diabetes Risk Stratification: A Hybrid Uncertainty Scoring Framework</span>
-              <span class="pub-authors">M. T. Hossain, R. H. Rejon, <b>A. K. Ahammed</b>, T. Rahman, T. Hasan, N. Mumenin</span>
-              <span class="pub-venue">4th International Conference on Computing Advancements (ICCA 2026)</span>
-            </li>
-            <li>
-              <span class="pub-title">Deep Learning-Based Identification of Lung and Colon Cancer</span>
-              <span class="pub-authors">S. T. Rahman, F. Akter, <b>A. K. Ahammed</b>, S. K. Das, A. W. Reza</span>
-              <span class="pub-venue">7th International Conference on Intelligent Computing and Optimization, Springer, 2023</span>
-            </li>
-            <li>
-              <span class="pub-title">Advancing Cucumber Disease Detection in Agriculture through Machine Vision and Drone Technology</span>
-              <span class="pub-authors">S. T. Rahman, N. Vaskar, <b>A. K. Ahammed</b>, M. Hasan</span>
-              <span class="pub-venue">2nd International Conference on Cyber Intelligence and Information Retrieval (CIIR 2023)</span>
-            </li>
-            <li>
-              <span class="pub-title">Impact Analysis of Rooftop Solar Photovoltaic Systems in Academic Buildings</span>
-              <span class="pub-authors">P. N. Nayan, <b>A. K. Ahammed</b>, A. Rahman, F. T. Johora, A. W. Reza, M. Arefin</span>
-              <span class="pub-venue">6th International Conference on Intelligent Computing and Optimization, Springer, 2023</span>
-            </li>
-          </ol>
-        </div>
+      <div class="entry">
+        <h3>Graduate Teaching Assistant</h3><span class="when">Oct 2023 to Jul 2025</span>
+        <span class="where">Department of CSE, East West University</span>
       </div>
-    </section>
-
-    <!-- ================= TEACHING ================= -->
-    <section class="block" id="teaching">
-      <div class="wrap">
-        <h2>Teaching</h2>
-        <div class="body teach">
-          <div>
-            <h3>Algorithms</h3>
-            <p>Undergraduate course. I design the quizzes, assignments and final exam question sets, and focus on reasoning about correctness and complexity, not memorizing code.</p>
-          </div>
-          <div>
-            <h3>Final-year projects</h3>
-            <p>I supervise undergraduate thesis and capstone groups, from reviewing proposals to guiding students through experiments and their first paper submissions.</p>
-          </div>
-          <div>
-            <h3>Research mentoring</h3>
-            <p>Through GENESIS Lab I run a structured program for beginner researchers, covering literature review, experiments, writing and submission.</p>
-          </div>
-        </div>
+      <div class="entry">
+        <h3>Undergraduate Teaching Assistant</h3><span class="when">Jun 2022 to Sep 2023</span>
+        <span class="where">Department of CSE, East West University</span>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- ================= EXPERIENCE ================= -->
-    <section class="block" id="experience">
-      <div class="wrap">
-        <h2>Experience</h2>
-        <div class="body">
-          <ol class="timeline" reversed>
-            <li class="current">
-              <div class="when">Oct 2025 to present</div>
-              <h3>Research Assistant</h3>
-              <p>Institute of Advanced Research and Technology</p>
-            </li>
-            <li class="current">
-              <div class="when">Jul 2025 to present</div>
-              <h3>Lecturer</h3>
-              <p>Department of CSE, World University of Bangladesh</p>
-            </li>
-            <li>
-              <div class="when">Oct 2023 to Jul 2025</div>
-              <h3>Graduate Teaching Assistant</h3>
-              <p>Department of CSE, East West University</p>
-            </li>
-            <li>
-              <div class="when">Jun 2022 to Sep 2023</div>
-              <h3>Undergraduate Teaching Assistant</h3>
-              <p>Department of CSE, East West University</p>
-            </li>
-          </ol>
-
-          <div class="edu">
-            <h3 class="sub">Education</h3>
-            <dl>
-              <div>
-                <dt>M.Sc. in Computer Science and Engineering, 2024 to 2025</dt>
-                <dd>East West University. CGPA 3.97 / 4.00. Thesis: Interpretable and Efficient Chest Diseases Classification: A Deep Learning Approach with Knowledge Distillation and XAI.</dd>
-              </div>
-              <div>
-                <dt>B.Sc. in Computer Science and Engineering, 2019 to 2023</dt>
-                <dd>East West University. CGPA 3.78 / 4.00, Cum Laude. Thesis: Predicting Air Quality Index Using Deep Learning and Real-time IoT Data.</dd>
-              </div>
-            </dl>
-          </div>
-
-          <div class="edu">
-            <h3 class="sub">Honours and awards</h3>
-            <ul class="honours">
-              <li>Full merit scholarship for the M.Sc. program, East West University (2024 to 2025)</li>
-              <li>Cum Laude honours at convocation, East West University</li>
-              <li>Full merit scholarship for the B.Sc. program, East West University (2022 to 2023)</li>
-              <li>Medha Lalon (Dean's List) Scholarship, East West University (2021 to 2022)</li>
-            </ul>
-          </div>
-        </div>
+  <!-- ===== Education ===== -->
+  <section class="sec" id="education">
+    <h2>Education</h2>
+    <div class="entries">
+      <div class="entry">
+        <h3>M.Sc. in Computer Science and Engineering</h3><span class="when">2024 to 2025</span>
+        <span class="where">East West University, Dhaka, Bangladesh. CGPA 3.97 / 4.00</span>
+        <p class="detail">Thesis: Interpretable and Efficient Chest Diseases Classification: A Deep Learning Approach with Knowledge Distillation and XAI</p>
       </div>
-    </section>
-
-    <!-- ================= CONTACT ================= -->
-    <!-- EDIT: your contact details. -->
-    <section class="block" id="contact">
-      <div class="wrap">
-        <h2>Contact</h2>
-        <div class="body">
-          <p>For collaborations, student supervision or speaking, email is the fastest way to reach me.</p>
-          <ul class="contact-list">
-            <li><span>Email</span><a href="mailto:amirkhabbab99@gmail.com">amirkhabbab99@gmail.com</a></li>
-            <li><span>GitHub</span><a href="https://github.com/amirKhabbab">github.com/amirKhabbab</a></li>
-            <li><span>Based in</span>Dhaka, Bangladesh</li>
-            <!-- EDIT: add more links in the same format, for example:
-            <li><span>Google Scholar</span><a href="https://scholar.google.com/citations?user=...">Google Scholar profile</a></li>
-            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/...">LinkedIn profile</a></li>
-            -->
-          </ul>
-        </div>
+      <div class="entry">
+        <h3>B.Sc. in Computer Science and Engineering</h3><span class="when">2019 to 2023</span>
+        <span class="where">East West University, Dhaka, Bangladesh. CGPA 3.78 / 4.00, Cum Laude</span>
+        <p class="detail">Thesis: Predicting Air Quality Index Using Deep Learning and Real-time IoT Data</p>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
-  <footer>
-    <div class="wrap">© <span id="year">2026</span> Amir Khabbab Ahammed</div>
-  </footer>
+  <!-- ===== Awards and skills ===== -->
+  <section class="sec">
+    <div class="two-col">
+      <div>
+        <h2>Honours and awards</h2>
+        <ul class="plain">
+          <li>Full merit scholarship, M.Sc. program, East West University (2024 to 2025)</li>
+          <li>Cum Laude, B.Sc. convocation, East West University</li>
+          <li>Full merit scholarship, B.Sc. program, East West University (2022 to 2023)</li>
+          <li>Medha Lalon (Dean's List) Scholarship, East West University (2021 to 2022)</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Skills</h2>
+        <dl class="skills">
+          <dt>Programming</dt><dd>Python, C, C++, Java, JavaScript, PHP</dd>
+          <dt>AI and ML</dt><dd>Deep learning, machine learning, computer vision, NLP</dd>
+          <dt>Data</dt><dd>MySQL, SQL Server, MongoDB</dd>
+          <dt>Tools</dt><dd>Git, MATLAB, PyCharm, Visual Studio</dd>
+          <dt>Languages</dt><dd>Bangla (native), English (fluent)</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
 
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+<footer>
+  <div class="container">
+    <span>Amir Khabbab Ahammed, Dhaka, Bangladesh. <a href="mailto:amirkhabbab99@gmail.com">amirkhabbab99@gmail.com</a></span>
+    <span>Last updated December 2026</span>
+  </div>
+</footer>
+
 </body>
 </html>
